@@ -1,0 +1,13 @@
+.env
+
+tmp/
+bin/
+
+*.exe
+
+node_modules/
+.next/
+
+.vscode/
+
+.idea/

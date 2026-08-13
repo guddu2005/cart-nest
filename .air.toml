@@ -1,0 +1,15 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/main.exe ./api-gateway"
+bin = "./tmp/main.exe"
+
+include_ext = ["go"]
+exclude_dir = ["tmp", "node_modules", ".git"]
+
+[log]
+time = true
+
+[misc]
+clean_on_exit = true
